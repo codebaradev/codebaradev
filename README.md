@@ -18,7 +18,7 @@
 
 I am **Damar Kandi**, a software developer from **Parepare, South Sulawesi, Indonesia**, focused on building reliable web applications, automating deployments, and maintaining Linux-based production infrastructure.
 
-## 🧱 Tech Stack & Pixel Inventory
+## 🧱 Technology
 
 | Slot | Technologies |
 | --- | --- |
@@ -33,6 +33,7 @@ I am **Damar Kandi**, a software developer from **Parepare, South Sulawesi, Indo
 [■] CI/CD Pipelines & Containerization
 [■] Reverse Proxy, Routing & Infrastructure Observability
 [■] Linux Server Administration
+[■] Agentic AI
 
 ```
 
