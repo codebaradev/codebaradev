@@ -45,6 +45,7 @@ I am **Damar Kandi**, a software developer from **Parepare, South Sulawesi, Indo
 ```
 
 📧 **Email:** [damarkandi12@gmail.com](https://www.google.com/search?q=mailto%3Adamarkandi12%40gmail.com)
+
 📍 **Location:** Parepare, South Sulawesi, Indonesia
 
 `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓`
