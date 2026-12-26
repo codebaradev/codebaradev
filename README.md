@@ -39,9 +39,8 @@ I am **Damar Kandi**, a software developer from **Parepare, South Sulawesi, Indo
 ## 📡 Connect
 
 ```text
-  █▀▀ █▀█ █▄ █ ▀█▀ ▄▀█ █▀▀ ▀█▀
-  █▄▄ █▄█ █ ▀█  █  █▀█ █▄▄  █
-
+█▀▀ █▀█ █▄ █ ▀█▀ ▄▀█ █▀▀ ▀█▀
+█▄▄ █▄█ █ ▀█  █  █▀█ █▄▄  █
 ```
 
 * 📧 **Email:** [damarkandi12@gmail.com](https://www.google.com/search?q=mailto%3Adamarkandi12%40gmail.com)
